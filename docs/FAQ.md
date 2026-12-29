@@ -41,6 +41,16 @@ Other apps have some of these. We have not tested them all side by side, so we d
 
 **Is there support?** Only GitHub issues, with no promised time. It comes without a warranty.
 
+## Tailscale
+
+**Does it work without Tailscale?** No, not even at home on the same Wi-Fi. The service has no other address. Guests are the one exception, through a [door](SETUP.md#optional-guests-without-tailscale) that is off by default.
+
+**Does it work away from home or the office?** Yes, from anywhere with internet, mobile data included, with Tailscale on in the phone and in the computer.
+
+**Why not open a port instead?** Because full control of a computer would then face the whole internet.
+
+**What if Tailscale is down?** There is no second way in for your own devices.
+
 ## Security
 
 **Can somebody on the internet reach my Mac?** The service listens only on your Tailscale address, unless you turn on the guests' door.

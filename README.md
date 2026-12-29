@@ -18,6 +18,26 @@ See the Mac's screen, hear it, type on it, unlock it. Open terminals, run virtua
 
 </div>
 
+## The need
+
+It started with a real one: getting into the server at work while away from it. One app showed the Mac's screen, another managed the server, and neither helped when the Mac was locked or the server did not finish starting.
+
+BLUETAIL puts that in one place, on the phone you already carry, without opening your computers to the internet.
+
+## Built on Tailscale
+
+[Tailscale](https://tailscale.com) is part of the design, not an extra. **BLUETAIL does not connect without it, not even on the same Wi-Fi.**
+
+| Tailscale does | BLUETAIL does |
+|---|---|
+| Joins your phone and your computers in a private network, from anywhere with internet | Shows the screen, sound, terminals and machines |
+| Finds the way through routers, with no ports to open | Listens only inside that network |
+| Says which device and account is calling | Asks for its own key, Face ID and a signature on top |
+
+So there are two locks: somebody who gets into your Tailscale network still cannot use BLUETAIL without a paired device. The cost: if Tailscale is down or signed out, there is no other way in. The one exception is the [guests' door](docs/SETUP.md#optional-guests-without-tailscale), off by default, which never controls the Mac.
+
+BLUETAIL is an independent project, not made or endorsed by Tailscale.
+
 ## What makes it different
 
 - **One app for both.** Remote desktops show a screen; server apps manage a server. BLUETAIL does both together, in cards you arrange.
@@ -57,7 +77,7 @@ For the real thing, follow **[the setup guide](docs/SETUP.md)**.
 
 ## What it cannot do
 
-- **It needs Tailscale** on the phone and on each computer. Its free Personal plan is for non-commercial use; a business needs a paid one.
+- **It needs Tailscale**, on and signed in, on the phone and on each computer. Its free Personal plan is for non-commercial use; a business needs a paid one.
 - **You build the app yourself** with Xcode. It is not in the App Store. With a free Apple account the app must be installed again every 7 days.
 - **One Mac and one Proxmox server** per app. No Windows, no Linux desktop, no Intel Mac, no Android.
 - **The server's screen is text only.** It shows the console, not a graphical desktop, and types with a US layout.
