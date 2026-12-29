@@ -1,0 +1,5 @@
+// Yours go in Local.xcconfig, next to this file. It is not in Git. See Local.example.xcconfig.
+PRODUCT_BUNDLE_IDENTIFIER = io.github.bluestudiolab.bluetail
+DEVELOPMENT_TEAM =
+GUEST_DOMAIN =
+#include? "Local.xcconfig"

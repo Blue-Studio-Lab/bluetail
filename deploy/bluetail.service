@@ -1,0 +1,13 @@
+[Unit]
+Description=BLUETAIL (remote control over Tailscale)
+After=network-online.target tailscaled.service
+Wants=network-online.target
+
+[Service]
+ExecStart=/usr/local/bin/bluetaild serve
+Restart=always
+RestartSec=5
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

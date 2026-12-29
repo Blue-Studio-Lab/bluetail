@@ -1,0 +1,15 @@
+{
+  "name": "Home server",
+  "port": 7480,
+  "backupStorage": "local",
+  "backupDir": "/var/lib/vz/dump",
+  "guests": {
+    "100": { "label": "Media", "services": ["jellyfin"] },
+    "101": { "label": "DNS", "note": "The house loses its DNS while it is off.", "critical": true, "services": ["pihole-FTL"] }
+  },
+  "mac": {
+    "user": "your-mac-user",
+    "ips": ["192.0.2.10"],
+    "macs": ["00:00:5e:00:53:01"]
+  }
+}

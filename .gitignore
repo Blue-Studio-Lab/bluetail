@@ -1,0 +1,19 @@
+.DS_Store
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+# never in git: identities, pairing tickets, device lists
+*.key
+*.pem
+pair*.json
+devices.json
+tickets.json
+sessions.json
+config.json
+activity.jsonl
+known_hosts
+mac_key*
+Local.xcconfig
+xcuserdata/
+.env*

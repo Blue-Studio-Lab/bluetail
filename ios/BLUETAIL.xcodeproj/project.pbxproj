@@ -1,0 +1,23 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1; classes = {}; objectVersion = 77;
+	objects = {
+		A1 = {isa = PBXProject; buildConfigurationList = C1; compatibilityVersion = "Xcode 16.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, es, Base); mainGroup = B1; productRefGroup = B3; projectDirPath = ""; projectRoot = ""; targets = (D1); attributes = {LastUpgradeCheck = 2700;};};
+		B1 = {isa = PBXGroup; children = (B9, B2, B3); sourceTree = "<group>";};
+		B2 = {isa = PBXFileSystemSynchronizedRootGroup; path = BLUETAIL; sourceTree = "<group>";};
+		B3 = {isa = PBXGroup; children = (B4); name = Products; sourceTree = "<group>";};
+		B9 = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>";};
+		B4 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "BLUETAIL.app"; sourceTree = BUILT_PRODUCTS_DIR;};
+		D1 = {isa = PBXNativeTarget; buildConfigurationList = C2; buildPhases = (E1, E2, E3); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (B2); name = BLUETAIL; productName = BLUETAIL; productReference = B4; productType = "com.apple.product-type.application";};
+		E1 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		E2 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		E3 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		C1 = {isa = XCConfigurationList; buildConfigurations = (F1, F2); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		C2 = {isa = XCConfigurationList; buildConfigurations = (F3, F4); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		F1 = {isa = XCBuildConfiguration; baseConfigurationReference = B9; name = Debug; buildSettings = {SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 26.0; SWIFT_VERSION = 5.0; ONLY_ACTIVE_ARCH = YES; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; ENABLE_TESTABILITY = YES; DEBUG_INFORMATION_FORMAT = dwarf;};};
+		F2 = {isa = XCBuildConfiguration; baseConfigurationReference = B9; name = Release; buildSettings = {SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 26.0; SWIFT_VERSION = 5.0; SWIFT_COMPILATION_MODE = wholemodule; SWIFT_OPTIMIZATION_LEVEL = "-O";};};
+		F3 = {isa = XCBuildConfiguration; name = Debug; buildSettings = {PRODUCT_NAME = "BLUETAIL"; CODE_SIGN_STYLE = Automatic; TARGETED_DEVICE_FAMILY = "1,2"; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = Info.plist; MARKETING_VERSION = 1.0.0; CURRENT_PROJECT_VERSION = 1; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; INFOPLIST_KEY_CFBundleDisplayName = "BLUETAIL"; INFOPLIST_KEY_NSFaceIDUsageDescription = "Face ID opens your computers and approves every change."; INFOPLIST_KEY_NSCameraUsageDescription = "The camera reads the pairing code of a computer."; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks"; };};
+		F4 = {isa = XCBuildConfiguration; name = Release; buildSettings = {PRODUCT_NAME = "BLUETAIL"; CODE_SIGN_STYLE = Automatic; TARGETED_DEVICE_FAMILY = "1,2"; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = Info.plist; MARKETING_VERSION = 1.0.0; CURRENT_PROJECT_VERSION = 1; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; INFOPLIST_KEY_CFBundleDisplayName = "BLUETAIL"; INFOPLIST_KEY_NSFaceIDUsageDescription = "Face ID opens your computers and approves every change."; INFOPLIST_KEY_NSCameraUsageDescription = "The camera reads the pairing code of a computer."; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks"; };};
+	};
+	rootObject = A1;
+}

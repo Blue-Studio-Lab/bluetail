@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use BLUETAIL in research or a product, please cite it as below."
+title: "BLUETAIL: control a Mac and a Proxmox server from an iPhone or iPad"
+type: software
+authors:
+  - name: "Blue Studio Lab"
+repository-code: "https://github.com/Blue-Studio-Lab/bluetail"
+license: Apache-2.0
+version: 0.1.0
+date-released: 2026-12-28
+keywords: [remote-desktop, macos, ios, proxmox, tailscale, homelab]

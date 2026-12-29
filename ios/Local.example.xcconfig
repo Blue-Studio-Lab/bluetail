@@ -1,0 +1,5 @@
+// Copy to Local.xcconfig and fill in.
+PRODUCT_BUNDLE_IDENTIFIER = com.example.bluetail
+DEVELOPMENT_TEAM = ABCDE12345
+// Only for guests without Tailscale: the domain whose invitations the app accepts. Empty = off.
+GUEST_DOMAIN =

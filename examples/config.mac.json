@@ -1,0 +1,8 @@
+{
+  "name": "Studio Mac",
+  "port": 7480,
+  "services": {
+    "com.example.website": "Website",
+    "homebrew.mxcl.postgresql@17": "Database"
+  }
+}
