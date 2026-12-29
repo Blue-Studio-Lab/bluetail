@@ -179,7 +179,11 @@ final class Emulator {
             case 49: pen.bg = -1
             case 38, 48:
                 var c: Int32 = -1
-                if i + 2 < p.count, p[i + 1] == 5 { c = Int32(min(p[i + 2], 255)); i += 2 } else if i + 4 < p.count, p[i + 1] == 2 { c = Int32(0x1000000 | (p[i + 2] & 255) << 16 | (p[i + 3] & 255) << 8 | (p[i + 4] & 255)); i += 4 }
+                if i + 2 < p.count, p[i + 1] == 5 { c = Int32(min(p[i + 2], 255)); i += 2 } else if i + 4 < p.count, p[i + 1] == 2 {
+                    let r: Int = p[i + 2] & 255, g: Int = p[i + 3] & 255, b: Int = p[i + 4] & 255
+                    let rgb: Int = (r << 16) | (g << 8) | b
+                    c = Int32(0x1000000 | rgb); i += 4
+                }
                 if v == 38 { pen.fg = c } else { pen.bg = c }
             default: break
             }
