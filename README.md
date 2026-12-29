@@ -20,7 +20,7 @@ See the Mac's screen, hear it, type on it, unlock it. Open terminals, run virtua
 
 ## What makes it different
 
-- **One app for both.** Most remote desktops show a screen; most server apps show graphs. BLUETAIL does the Mac's screen and the Proxmox server together, in cards you arrange.
+- **One app for both.** Remote desktops show a screen; server apps manage a server. BLUETAIL does both together, in cards you arrange.
 - **It helps when things go wrong.** Unlock a locked Mac from the phone. See the server's text console, with or without a monitor connected. Optionally, let the server bring the Mac back after a restart.
 - **Nothing in the middle.** No BLUETAIL account, no relay of ours, no telemetry. The service listens only on your Tailscale address, unless you turn on the guests' door.
 - **The key stays in the iPhone.** It lives in the Secure Enclave and answers only to Face ID. Power, services, new terminals and people each need a new signature, and go in a log.
@@ -57,15 +57,18 @@ For the real thing, follow **[the setup guide](docs/SETUP.md)**.
 
 ## What it cannot do
 
-- **It needs Tailscale** on the phone and on each computer. The free plan is enough for one person.
+- **It needs Tailscale** on the phone and on each computer. Its free Personal plan is for non-commercial use; a business needs a paid one.
 - **You build the app yourself** with Xcode. It is not in the App Store. With a free Apple account the app must be installed again every 7 days.
 - **One Mac and one Proxmox server** per app. No Windows, no Linux desktop, no Intel Mac, no Android.
 - **The server's screen is text only.** It shows the console, not a graphical desktop, and types with a US layout.
+- **It cannot wake a sleeping Mac.** Keep the Mac from sleeping if you need it at any time.
 - **No file transfer and no microphone.** The clipboard is text.
 - **After a restart, a Mac with FileVault waits for its password.** The server can type it for you if you [set that up](docs/SETUP.md#optional-bring-the-mac-back-after-a-restart).
 - **Protected video** (films from streaming services) is black, as in any screen capture.
 
 **Not tested enough yet:** a physical mouse and keyboard on a real iPad, recovery after a real power cut, unlocking across different macOS versions, and the guests' door against a live Cloudflare account. Reports are welcome.
+
+Windows, Linux, cost, data use, a lost phone? **[Questions and answers](docs/FAQ.md)**.
 
 ## How it works
 
